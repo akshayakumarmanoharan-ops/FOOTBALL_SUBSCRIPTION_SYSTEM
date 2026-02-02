@@ -1,9 +1,12 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/SpringappApplication.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/aop/LoggingAspect.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/configuration/AppConfiguration.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/AttendanceController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MemberController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MembershipController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MembershipTypeController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/PaymentController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/exception/GlobalExceptionHandler.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Attendance.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Member.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Membership.java
@@ -19,5 +22,6 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/MemberServiceImpl.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/MembershipService.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/MembershipTypeService.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/MembershipTypeServiceImpl.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/PaymentService.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/PaymentServiceImpl.java
